@@ -2,6 +2,11 @@
 ### Our components are organized as follows: <br/> 
 * `Root` <br/> 
   * `App`<br/>
+    * `Header`<br/>
+    * (main component goes here)<br/>
+    * `Header`<br/>
+    * `Header`<br/>
+    * `Header`<br/>
     * `NavBar`<br/>
     * (main component goes here)<br/>
     * `Footer`<br/>
