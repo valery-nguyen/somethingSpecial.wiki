@@ -1,4 +1,4 @@
-[somethingSpecial in progress!]
+[somethingSpecial live!]
 
 * [MVP list]
 * [Schema]
@@ -8,7 +8,7 @@
 * [Valery's Fullstack]
 
 [//]: # (reference links are listed below)
-[somethingSpecial in progress!]: <https://github.com/valery-nguyen/somethingSpecial/wiki>
+[somethingSpecial live!]: <https://www.somethingspecial.io/>
 [MVP list]: <https://github.com/valery-nguyen/somethingSpecial/wiki/MVP-List>
 [Schema]: <https://github.com/valery-nguyen/somethingSpecial/wiki/schema>
 [Sample State]: <https://github.com/valery-nguyen/somethingSpecial/wiki/sample-state>
