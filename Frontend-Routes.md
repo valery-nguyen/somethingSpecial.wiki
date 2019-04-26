@@ -4,29 +4,30 @@
   * `App`<br/>
     * `Header`<br/>
     * (main component goes here)<br/>
-    * `Header`<br/>
-    * `Header`<br/>
-    * `Header`<br/>
-    * `NavBar`<br/>
-    * (main component goes here)<br/>
     * `Footer`<br/>
-### The following routes, defined in App, will render components between NavBar and Footer.<br/>
+    * `SessionPanel`<br/>
+    * `CartPanel`<br/>
+    * `ShipPanel`<br/>
+### The following routes, defined in App, will render components between Header and Footer.<br/>
+* `/products`<br/>
+  * `ProductsIndexContainer`<br/>
+* `/product/:productTitle`<br/>
+  * `ProductShowContainer`<br/>
+* `/checkout/cart`<br/>
+  * `Cart`<br/>
+* `/search`<br/>
+  * `ProductSearchContainer`<br/>
+* `/category/:categoryName`<br/>
+  * `CategoryContainer`<br/>
+* `/orders`<br/>
+  * `OrderHistoryContainer`<br/>
+* `/account`<br/>
+  * `AccountInformations`<br/>
+* `/wishes`<br/>
+  * `Wishes`<br/>
+* `/product/:productTitle/review`<br/>
+  * `ReviewForm`<br/>
+* `/construction`<br/>
+  * `UnderConstruction`<br/>
 * `/`<br/>
-  * `Splash`<br/>
-* `/login`<br/>
-  * `SessionForm`<br/>
-* `/signup`<br/>
-  * `SessionForm`<br/>
-* `/home`<br/>
-  * `ProductIndex`<br/>
-    * `ProductIndexItem`<br/>
-* `/users/:userId`<br/>
-  * `ProfileComponent`<br/>
-  * `CartIndex`<br/>
-    * `ProductIndexItem`<br/>
-* `/products/new`<br/>
-  * `ProductForm`<br/>
-* `/products/:productId`<br/>
-  * `ProductShow`<br/>
-* `/products/:productId/edit`<br/>
-  * `ProductForm`<br/>
+  * `ProductsIndexContainer`<br/>
