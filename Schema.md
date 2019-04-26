@@ -45,8 +45,8 @@
 | column name | data type | details |
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
-| `product_id` | integer | not null, foreign key |
-| `image_url` | string | not null |
+| `product_id` | integer | not null, indexed, foreign key |
+| `image_url` | string | not null, indexed |
 
 * index on `[:product_id, : image_url], unique: true`
 
@@ -54,8 +54,8 @@
 | column name | data type | details |
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
-| `user_id` | integer | not null, foreign key |
-| `product_id` | integer | not null, foreign key |
+| `user_id` | integer | not null, indexed, foreign key |
+| `product_id` | integer | not null, indexed, foreign key |
 | `quantity` | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
@@ -66,8 +66,8 @@
 | column name | data type | details |
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
-| `name` | string | not null |
-| `product_id` | integer | not null, foreign key |
+| `name` | string | not null, indexed |
+| `product_id` | integer | not null, indexed, foreign key |
 
 * index on `[:name, : product_id], unique: true`	
 
