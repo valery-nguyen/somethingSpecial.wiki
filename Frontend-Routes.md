@@ -10,17 +10,17 @@
     * `ShipPanel`<br/>
 ### The following routes, defined in App, will render components between Header and Footer.<br/>
 * `/products`<br/>
-  * `ProductsIndexContainer`<br/>
+  * `ProductsIndex`<br/>
 * `/product/:productTitle`<br/>
-  * `ProductShowContainer`<br/>
+  * `ProductShow`<br/>
 * `/checkout/cart`<br/>
   * `Cart`<br/>
 * `/search`<br/>
-  * `ProductSearchContainer`<br/>
+  * `ProductSearch`<br/>
 * `/category/:categoryName`<br/>
-  * `CategoryContainer`<br/>
+  * `Category`<br/>
 * `/orders`<br/>
-  * `OrderHistoryContainer`<br/>
+  * `OrderHistory`<br/>
 * `/account`<br/>
   * `AccountInformations`<br/>
 * `/wishes`<br/>
@@ -30,4 +30,4 @@
 * `/construction`<br/>
   * `UnderConstruction`<br/>
 * `/`<br/>
-  * `ProductsIndexContainer`<br/>
+  * `ProductsIndex`<br/>
