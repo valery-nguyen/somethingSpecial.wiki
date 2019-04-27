@@ -1,7 +1,7 @@
 somethingSpecial, an UncommonGoods clone, is an application providing a wide range of unique gifts ideas for the users to choose and order from.
 
 #### 1. Hosting on Heroku | Day 1
-* https://something-special-app.herokuapp.com/#/
+* https://something-special-app.herokuapp.com/
 #### 2. New account creation, login, and guest/demo login | Day 1
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
@@ -29,3 +29,5 @@ somethingSpecial, an UncommonGoods clone, is an application providing a wide ran
 * Users can view all reviews written for a product
 #### 8. Responsive Website (bonus) | Day 2-14
 * Users on tablets and mobile devices have access to all website functionalities through a simple and smooth site layout
+#### 9. Host website at a custom domain (bonus)
+* https://www.somethingspecial.io/
